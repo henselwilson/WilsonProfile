@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hensel Wilson – Software Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">HW</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Hensel Wilson</h1>
+        <p class="hero-title">Backend Engineer &amp; Software Developer</p>
+        <p class="hero-tagline">Building scalable, cloud-native enterprise applications with Java &amp; Spring Boot</p>
+        <div class="hero-cta">
+          <a href="#experience" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/henselwilson" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-avatar">
+          <img src="avatar.jpg" alt="HW" />
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>Backend Engineer with <strong>5+ years</strong> of experience designing and building scalable enterprise-grade applications using <strong>Java, Spring Boot, and microservices architecture</strong>.</p>
+          <p>Strong expertise in developing high-throughput REST APIs, event-driven systems, and cloud-native applications on AWS. Proven ability in performance optimization, distributed system design, and asynchronous processing.</p>
+          <p>AWS Certified Developer with hands-on experience in system design, test automation, and leveraging AI-assisted development tools to improve engineering productivity.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">40%</span>
+            <span class="stat-label">Performance Gains</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">30%</span>
+            <span class="stat-label">Cost Savings</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">AWS</span>
+            <span class="stat-label">Certified Developer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-server"></i></div>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Spring MVC</span>
+            <span class="tag">Spring Data JPA</span>
+            <span class="tag">Hibernate</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Microservices</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-cogs"></i></div>
+          <h3>Core Java &amp; System Design</h3>
+          <div class="skill-tags">
+            <span class="tag">Multithreading</span>
+            <span class="tag">Concurrency</span>
+            <span class="tag">Async Processing</span>
+            <span class="tag">JVM Tuning</span>
+            <span class="tag">OOD</span>
+            <span class="tag">Design Patterns</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-stream"></i></div>
+          <h3>Event Streaming</h3>
+          <div class="skill-tags">
+            <span class="tag">Kafka</span>
+            <span class="tag">SQS</span>
+            <span class="tag">SNS</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+          <h3>Cloud &amp; Infrastructure</h3>
+          <div class="skill-tags">
+            <span class="tag">AWS S3</span>
+            <span class="tag">SQS</span>
+            <span class="tag">Lambda</span>
+            <span class="tag">EKS</span>
+            <span class="tag">EC2</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Kubernetes</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Observability</h3>
+          <div class="skill-tags">
+            <span class="tag">Grafana</span>
+            <span class="tag">Datadog</span>
+            <span class="tag">Prometheus</span>
+            <span class="tag">Splunk</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-vial"></i></div>
+          <h3>Testing &amp; QE</h3>
+          <div class="skill-tags">
+            <span class="tag">JUnit</span>
+            <span class="tag">Mockito</span>
+            <span class="tag">JMeter</span>
+            <span class="tag">Locust</span>
+            <span class="tag">Postman</span>
+            <span class="tag">WireMock</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h3>Databases &amp; CI/CD</h3>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">SonarQube</span>
+            <span class="tag">Jenkins</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="timeline">
+
+        <!-- Comcast - Engineer 3 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Engineer 3, Software Development &amp; Engineering</h3>
+                <p class="company">Comcast India Engineering Centre, Chennai</p>
+              </div>
+              <span class="timeline-date">Dec 2022 – Present</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Developed backend systems exposed through REST APIs using Spring Framework, Spring JPA, Hibernate ORM, and Spring AOP.</li>
+              <li>Led an engineering team to design and maintain an orchestration system for Media Processing Workflows using a Python-based orchestration framework (SDVI-Rally).</li>
+              <li>Initiated Spec Driven Development (SDD) with the Openspec Framework for code generation and rapid prototyping, improving development efficiency.</li>
+              <li>Developed a Custom AI Agent app utilizing licensed internal LLMs (Claude, GPT) trained to perform RAG on internal documentation.</li>
+              <li>Mentored junior developers and ensured security and coding best practices through code reviews and engineering discussions.</li>
+              <li>Led technical discussions in Engineering Review and Risk Assessment meetings, identifying potential system vulnerabilities.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Comcast - Dev Engineer 2 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Development Engineer 2</h3>
+                <p class="company">Comcast India Engineering Centre, Chennai</p>
+              </div>
+              <span class="timeline-date">Dec 2022 – Present</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Designed and developed Java Spring Boot microservices powering automated media ingestion, transcoding, and delivery pipelines.</li>
+              <li>Implemented event-driven workflows using Kafka and AWS messaging services, enabling asynchronous communication between microservices.</li>
+              <li>Developed a custom performance testing framework using JMeter and Locust, achieving <strong>30% infrastructure cost savings</strong>.</li>
+              <li>Conducted deep performance analysis and JVM tuning, resulting in a <strong>40% performance improvement</strong>.</li>
+              <li>Designed scalable media ingestion pipelines integrating S3 storage, message queues, and processing services.</li>
+              <li>Implemented observability using Grafana and Datadog, enabling proactive monitoring and faster incident resolution.</li>
+            </ul>
+            <div class="tech-stack">
+              <strong>Tech:</strong> Java, Spring Boot, Hibernate, Kafka, AWS (S3, SQS, Lambda, EKS, EC2), Docker, Kubernetes, Grafana, Datadog, JMeter
+            </div>
+          </div>
+        </div>
+
+        <!-- Amazon - Senior -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Senior Quality Services Associate</h3>
+                <p class="company">Amazon Development Centre, Chennai</p>
+              </div>
+              <span class="timeline-date">Mar 2020 – Dec 2022</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Developed Python-based automation frameworks to test device-level software and backend integrations across multiple platforms.</li>
+              <li>Built automated reporting and test execution tools, reducing manual test documentation effort by <strong>90%</strong>.</li>
+              <li>Performed functional, regression, performance, and resiliency testing on nightly builds.</li>
+              <li>Collaborated with development teams to identify performance bottlenecks and reliability issues.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Amazon - QSA -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Quality Services Associate</h3>
+                <p class="company">Amazon Development Centre, Chennai</p>
+              </div>
+              <span class="timeline-date">Mar 2020 – Dec 2022</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Developed and maintained test automation scripts for device testing infrastructure using Python.</li>
+              <li>Executed endurance, regression, and performance testing pipelines, ensuring reliability of software builds before release.</li>
+            </ul>
+            <div class="tech-stack">
+              <strong>Tech:</strong> Python, Linux, TestRail, JIRA, Android, iOS
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Personal Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-walkie-talkie"></i></div>
+          <h3>Jabbery</h3>
+          <p class="project-subtitle">Mobile Walkie-Talkie App</p>
+          <p>Real-time push-to-talk mobile communication app enabling voice messaging between nearby devices using mobile hotspot networking and UDP-based communication.</p>
+          <div class="skill-tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Networking</span>
+            <span class="tag">UDP</span>
+          </div>
+          <a href="https://github.com/henselwilson/jabbery" target="_blank" rel="noopener noreferrer" class="project-link">
+            <i class="fab fa-github"></i> View on GitHub
+          </a>
+        </div>
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-chart-bar"></i></div>
+          <h3>Chennai House Price Prediction</h3>
+          <p class="project-subtitle">Machine Learning &amp; Flask</p>
+          <p>ML model using XGBoost achieving R² score of 0.988. Deployed using Flask to predict house prices based on user-input features.</p>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Flask</span>
+            <span class="tag">XGBoost</span>
+          </div>
+          <a href="https://github.com/henselwilson/ChennaiHousePriceAnalysisAndPrediction" target="_blank" rel="noopener noreferrer" class="project-link">
+            <i class="fab fa-github"></i> View on GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">Education &amp; Certifications</h2>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>B.E. Mechanical Engineering</h3>
+          <p class="edu-institution">Peri Institute of Technology</p>
+          <span class="edu-year">2015 – 2019</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fab fa-aws"></i></div>
+          <h3>AWS Certified Developer – Associate</h3>
+          <p class="edu-institution">Amazon Web Services (DVA-C02)</p>
+          <span class="edu-year">2026</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-brain"></i></div>
+          <h3>Master Data Science &amp; Advanced Programming</h3>
+          <p class="edu-institution">Guvi (IIT Madras)</p>
+          <span class="edu-year"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-text">I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology.</p>
+      <div class="contact-links">
+        <a href="https://github.com/henselwilson" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fab fa-github"></i>
+          <span>GitHub</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fab fa-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="mailto:henselwilson@example.com" class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>Email Me</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Hensel Wilson. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
